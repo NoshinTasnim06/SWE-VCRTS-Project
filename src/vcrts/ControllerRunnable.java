@@ -53,7 +53,7 @@ public class ControllerRunnable implements Runnable {
 		{
 			messageOut = type + " ";
 			if (accept)
-				messageOut += id + " has been processed";
+				messageOut += id + " has been accepted";
 			else
 				messageOut += id + " has been rejected";
 			send(messageOut);

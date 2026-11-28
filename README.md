@@ -42,3 +42,9 @@ The objective is to provide a system that:
 * Added request acknowledgments and approval/rejection notifications.
 * Developed a VCController interface to accept or reject requests, ensuring only approved data is stored.
 * Incorporated multithreading to handle client-server communication and incoming requests.
+
+### Milestone 6: Database
+* Database: Completed.
+* Integrated MySQL database into client-server model.
+* Added VCController functionality to accept or reject database requests.
+* Ensured only approved data is stored in the database.

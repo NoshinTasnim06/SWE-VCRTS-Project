@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS job (
     duration    INT,
     deadline    VARCHAR(30),
     importance  INT,
-    job_status  VARCHAR(20),
+    job_status  ENUM('QUEUED', 'In Progress', 'Completed') DEFAULT 'QUEUED',
     PRIMARY KEY (jobID),
     INDEX idx_job_client (clientID)
 );
@@ -45,7 +45,7 @@ CREATE TABLE IF NOT EXISTS vehicle (
     cpu_cores       INT,
     storage_gb      INT,
     residency_time  INT,
-    vehicle_status  VARCHAR(20),
+    vehicle_status  ENUM('Available', 'Unavailable') DEFAULT 'Unavailable',
     PRIMARY KEY (vehicleID),
     INDEX idx_vehicle_owner (ownerID)
 );
