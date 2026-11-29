@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS job (
     duration    INT,
     deadline    VARCHAR(30),
     importance  INT,
-    job_status  ENUM('QUEUED', 'In Progress', 'Completed') DEFAULT 'QUEUED',
+    job_status  ENUM('QUEUED', 'IN PROGRESS', 'CANCELLED','COMPLETED') DEFAULT 'QUEUED',
     PRIMARY KEY (jobID),
     INDEX idx_job_client (clientID)
 );
